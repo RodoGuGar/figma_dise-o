@@ -1,0 +1,9 @@
+.img_div {
+  display: flex;
+  justify-content: center;
+}
+
+.img_illustration {
+  width: 80vw;
+  margin-top: -75px;
+}
